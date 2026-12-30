@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+aeon
+matplotlib
+openai          # OpenAI-compatible client for Groq, OpenAI, Mistral, OpenRouter and Ollama
+openpyxl        # annotation sheets (rev_claims.py kit)
+# optional
+# tensorflow    # TCN / integrated gradients (not used in the paper)
+# anthropic     # Claude as explainer or judge (not used in the paper)

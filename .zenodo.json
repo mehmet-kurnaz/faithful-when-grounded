@@ -1,0 +1,11 @@
+{
+  "title": "Faithful When Grounded: code for evaluating evidence-based LLM explanations of time series classifiers",
+  "upload_type": "software",
+  "description": "Code, prompts and analysis scripts for the paper 'Faithful When Grounded: Evaluating Evidence-Based LLM Explanations of Time Series Classifiers'.",
+  "creators": [
+    {"name": "Kurnaz, Mehmet", "affiliation": "Sivas University of Science and Technology", "orcid": "0009-0003-1303-1623"},
+    {"name": "Alagöz, Celal", "affiliation": "Sivas University of Science and Technology", "orcid": "0000-0001-9812-1473"}
+  ],
+  "license": "MIT",
+  "keywords": ["time series classification", "explainable AI", "large language models", "faithfulness", "UCR"]
+}
