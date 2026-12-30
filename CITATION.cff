@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Faithful When Grounded: code for evaluating evidence-based LLM explanations of time series classifiers"
+type: software
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: Kurnaz
+    given-names: Mehmet
+    orcid: "https://orcid.org/0009-0003-1303-1623"
+    affiliation: "Sivas University of Science and Technology"
+  - family-names: Alagöz
+    given-names: Celal
+    orcid: "https://orcid.org/0000-0001-9812-1473"
+    affiliation: "Sivas University of Science and Technology"
+keywords: [time series classification, explainable AI, large language models, faithfulness, UCR]
